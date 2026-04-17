@@ -52,3 +52,5 @@ Agrega la siguiente configuración:
   ```
 
 * Puedes agregar múltiples configuraciones dentro del array `"configurations"` según tus necesidades (por ejemplo, distintos comandos o entornos).
+
+[launch.json](https://github.com/user-attachments/files/26839999/launch.json)
