@@ -19,9 +19,14 @@ Agrega la siguiente configuración:
             "python": "${workspaceFolder}/.venv/Scripts/python.exe",
             "program": "${workspaceFolder}/reactor",
             "pythonArgs": ["-B"],
-            "args": ["serve"],
+            "args": ["app:inspire"],
+            "cwd": "${workspaceFolder}",
             "console": "integratedTerminal",
-            "justMyCode": false
+            "justMyCode": false,
+            "env": {
+                "PATH": "${workspaceFolder}/.venv/Scripts;${env:PATH}",
+                "VIRTUAL_ENV": "${workspaceFolder}/.venv"
+            }
         }
     ]
 }
