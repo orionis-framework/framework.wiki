@@ -19,7 +19,7 @@ Agrega la siguiente configuración:
             "python": "${workspaceFolder}/.venv/Scripts/python.exe",
             "program": "${workspaceFolder}/reactor",
             "pythonArgs": ["-B"],
-            "args": ["app:inspire"],
+            "args": ["serve"],
             "cwd": "${workspaceFolder}",
             "console": "integratedTerminal",
             "justMyCode": false,
