@@ -1,5 +1,3 @@
-# 📦 Manual de Clonación (Framework)
-
 Sigue estos pasos para configurar correctamente el entorno del framework:
 
 ## 1. Crear el fork
