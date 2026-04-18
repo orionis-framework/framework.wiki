@@ -13,7 +13,7 @@ Agrega la siguiente configuración:
     "version": "1.0.0",
     "configurations": [
         {
-            "name": "Debug CLI Entry Point",
+            "name": "Debug Orionis Entry Point",
             "type": "debugpy",
             "request": "launch",
             "python": "${workspaceFolder}/.venv/Scripts/python.exe",
